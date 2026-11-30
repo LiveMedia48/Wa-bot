@@ -40,16 +40,6 @@ npm start
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:58A6FF,100:000000&height=100&section=footer&text=Powered+by+AI&fontSize=24&fontColor=58A6FF" width="100%"/>
 </div>
 
-## Clone with Live Media banner
-
-To show the Live Media banner first and then Git's real clone progress, run:
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/LiveMedia48/LiveMedia48-Template/main/clone-live-media.sh | bash -s -- https://github.com/LiveMedia48/REPOSITORY.git
-```
-
-Replace `REPOSITORY` with this project's name. Works in Kali Linux and Termux. This one-shot command does not install anything or change shell/system settings; it runs only the requested clone.
-
 ## LiveMedia48 clone banner (optional)
 
 In Zsh, run:
